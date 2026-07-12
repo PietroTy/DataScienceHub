@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+    <title>Data Science Hub: BI, Big Data & Machine Learning</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@stlite/mountable@0.55.0/build/stlite.css" />
+  </head>
+  <body>
+    <div id="root"></div>
+    <script src="https://cdn.jsdelivr.net/npm/@stlite/mountable@0.55.0/build/stlite.js"></script>
+    <script>
+      stlite.mount({
+        requirements: ["pandas", "numpy", "plotly", "scikit-learn", "statsmodels"],
+        entrypoint: "app.py",
+        streamlitConfig: {
+          "theme.base": "dark",
+          "theme.primaryColor": "#3b82f6",
+          "theme.backgroundColor": "#0c0c14",
+          "theme.secondaryBackgroundColor": "#1e1e2f",
+          "theme.textColor": "#ffffff"
+        },
+        files: {
+          "app.py": { url: "app.py" },
+          "ds_logo.png": { url: "ds_logo.png" },
+          "views/home.py": { url: "views/home.py" },
+          "views/1_Credito.py": { url: "views/1_Credito.py" },
+          "views/2_Bank_Marketing.py": { url: "views/2_Bank_Marketing.py" },
+          "views/3_Business_Intelligence.py": { url: "views/3_Business_Intelligence.py" },
+          "views/4_Estatistica_Aplicada.py": { url: "views/4_Estatistica_Aplicada.py" },
+          "views/5_Big_Data_Analytics.py": { url: "views/5_Big_Data_Analytics.py" },
+          "views/6_Machine_Learning_Preditivo.py": { url: "views/6_Machine_Learning_Preditivo.py" },
+          "views/7_Segmentacao_de_Clientes.py": { url: "views/7_Segmentacao_de_Clientes.py" }
+        }
+      }, document.getElementById("root"));
+    </script>
+  </body>
+</html>
